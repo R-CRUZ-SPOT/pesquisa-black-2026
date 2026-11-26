@@ -320,7 +320,7 @@ function renderStep1(){
   var fora = S.mode==="fora";
   var h = stepper(1)+'<h1>'+(fora?"Loja fora do roteiro":"Qual loja você está visitando?")+'</h1><p class="sub">'
     + (fora?"Informe os dados da loja para começar a avaliação.":"Informe seu nome, a UF e a cidade para ver as lojas do roteiro.")+'</p>';
-  h += '<div class="card"><label class="l" for="vn">Seu nome</label><input type="text" id="vn" autocomplete="name" placeholder="Digite seu nome" value="'+esc(VISITOR)+'"></div>';
+  h += '<div class="card"><label class="l" for="vn">Seu nome *</label><input type="text" id="vn" autocomplete="name" placeholder="Digite seu nome" value="'+esc(VISITOR)+'"></div>';
   if(!fora){
     var ufs = uniq(STORES.map(function(s){return s.uf})), cids = S.uf ? uniq(STORES.filter(function(s){return s.uf===S.uf}).map(function(s){return s.cidade})) : [];
     var redes = S.cid ? uniq(STORES.filter(function(s){return s.uf===S.uf && s.cidade===S.cid}).map(function(s){return s.rede})) : [];
