@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dashboard Roteiro Black 2026 – Epson</title>
+<style>
+:root{
+  --bg:#f2f4f9;--card:#fff;--tx:#14213d;--mut:#667089;--bd:#d8deeb;--pri:#003399;--pri-t:#e7eeff;--onp:#fff;
+  --good:#17803a;--good-t:#e3f5ea;--mid:#c98200;--mid-t:#fff1d6;--bad:#c62828;--bad-t:#fde8e8;--neu:#4a6fd0;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0e1320;--card:#182033;--tx:#eef1f8;--mut:#9ba5bd;--bd:#2c3650;--pri:#7fa6ff;--pri-t:#22305a;--onp:#0e1320;
+  --good:#5fd484;--good-t:#16392a;--mid:#f2b24a;--mid-t:#3d2f12;--bad:#ff8080;--bad-t:#401c1f;--neu:#7fa6ff;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.4 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+button,select{font:inherit;color:inherit}
+header{background:var(--card);border-bottom:1px solid var(--bd);padding:12px 20px}
+.top{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{font:900 22px/1 "Arial Black",Arial,sans-serif;letter-spacing:2px;color:var(--pri)}
+.ttl{flex:1;min-width:200px}.ttl b{display:block;font-size:16px}.ttl small{color:var(--mut)}
+.btn{border:1px solid var(--pri);background:var(--pri);color:var(--onp);border-radius:10px;padding:9px 16px;font-weight:700;cursor:pointer}
+.btn.sec{background:transparent;color:var(--pri)}
+main{max-width:1200px;margin:0 auto;padding:16px 20px 40px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.filters select{padding:9px 10px;border:1px solid var(--bd);border-radius:10px;background:var(--card);min-width:140px}
+.grid{display:grid;gap:12px}
+.kpis{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-bottom:12px}
+.kpi,.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px}
+.kpi small{color:var(--mut);font-size:12px;display:block}
+.kpi b{font-size:30px;line-height:1.15;display:block}
+.kpi span{font-size:12px;color:var(--mut)}
+.kpi.good b{color:var(--good)}.kpi.bad b{color:var(--bad)}
+.two{grid-template-columns:repeat(auto-fit,minmax(340px,1fr));margin-bottom:12px}
+h2{font-size:15px;margin:0 0 10px}
+.q{margin-bottom:16px}.q:last-child{margin-bottom:0}
+.q .nm{display:flex;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:6px}.q .nm span{color:var(--mut);font-weight:400}
+.stack{display:flex;height:26px;border-radius:7px;overflow:hidden;background:var(--bd)}
+.stack i{display:grid;place-items:center;color:#fff;font-size:12px;font-weight:700;font-style:normal;min-width:0;overflow:hidden}
+.t-good{background:var(--good)}.t-mid{background:var(--mid)}.t-bad{background:var(--bad)}.t-neu{background:var(--neu)}
+.leg{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin-top:6px}
+.leg em{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.cover{height:10px;background:var(--bd);border-radius:5px;overflow:hidden;margin:8px 0 4px}.cover i{display:block;height:100%;background:var(--good)}
+.sc{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:8px 6px;text-align:center;border-bottom:1px solid var(--bd);white-space:nowrap}
+th{color:var(--mut);font-weight:600;font-size:12px}th:first-child,td:first-child{text-align:left}
+td.g{color:var(--good);font-weight:700}td.b{color:var(--bad);font-weight:700}td.m{color:var(--mid);font-weight:700}
+.it{padding:9px 0;border-bottom:1px solid var(--bd)}.it:last-child{border:0}
+.it b{display:block;font-size:14px}.it small{color:var(--mut);font-size:12px}
+.chips{display:flex;gap:5px;flex-wrap:wrap;margin-top:4px}
+.chip{font-size:11px;font-weight:700;padding:2px 8px;border-radius:9px;background:var(--pri-t);color:var(--pri)}
+.chip.good{background:var(--good-t);color:var(--good)}.chip.mid{background:var(--mid-t);color:var(--mid)}.chip.bad{background:var(--bad-t);color:var(--bad)}
+.ob{font-size:12px;margin-top:4px;color:var(--mut);font-style:italic}
+.list{max-height:420px;overflow:auto}
+.msg{padding:30px;text-align:center;color:var(--mut)}
+.err{background:var(--bad-t);color:var(--bad);padding:12px 14px;border-radius:12px;margin-bottom:12px;font-weight:600}
+.demo{background:var(--mid-t);color:var(--mid);padding:10px 14px;border-radius:12px;margin-bottom:12px;font-weight:600;font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="top">
+  <div class="logo">EPSON</div>
+  <div class="ttl"><b>Dashboard · Pesquisa Roteiro Black 2026</b><small id="upd">Carregando…</small></div>
+  <button class="btn sec" id="rf">Atualizar</button>
+  <button class="btn" id="dl">Baixar CSV</button>
+</div></header>
+<main>
+  <div id="alert"></div>
+  <div class="filters">
+    <select id="fUf"></select><select id="fRede"></select><select id="fRota"></select><select id="fVis"></select><select id="fDia"></select>
+  </div>
+  <div id="out"></div>
+</main>
+
+<script>
+/* ===================== CONFIGURAÇÃO ===================== */
+var CONFIG = {
+  endpoint: "https://script.google.com/macros/s/AKfycbyEoPW02WP85hqYRN2CwhQCuT37tkaCmNHcRBnnHPKGpsAaCDJQ3y8aYF7dny7HXc36/exec",          // mesma URL /exec do Apps Script usada no index.html
+  token: "",             // NUNCA gravar aqui: a chave vem do link (#chave=...) ou é digitada na tela
+  refreshSeconds: 60     // atualização automática
+};
+// Abra o arquivo com ?demo no final do endereço para ver com dados de exemplo.
+
+/* Lojas do roteiro (EXEMPLO – manter igual ao index.html) [id, UF, cidade, rede, loja] */
+/*STORES_BEGIN*/
+var STORES = [
+  ["16", "RJ", "Rio de Janeiro", "CARREFOUR", "CARREFOUR - BARRA"],
+  ["1485", "RJ", "Rio de Janeiro", "CARREFOUR", "CARREFOUR - CAMPO GRANDE"],
+  ["1564", "RJ", "Rio de Janeiro", "CARREFOUR", "CARREFOUR - JARDIM SULACAP"],
+  ["939", "RJ", "Rio de Janeiro", "CARREFOUR", "CARREFOUR - NORTE SHOP"],
+  ["2034", "RJ", "Rio de Janeiro", "CASAS BAHIA", "CASAS BAHIA - CAMPO GRANDE 1"],
+  ["4413", "RJ", "Rio de Janeiro", "CASAS BAHIA", "CASAS BAHIA - SHOPPING SULACAP - RJ"],
+  ["4159", "RJ", "Rio de Janeiro", "CASAS BAHIA", "CASAS BAHIA – PARK SHOPPING JACAREPAGUÁ"],
+  ["1538", "RJ", "Rio de Janeiro", "CAÇULA", "CAÇULA - SAO CRISTOVAO"],
+  ["3921", "RJ", "Rio de Janeiro", "LASA", "LASA - AMERICAS SHOPPING"],
+  ["3919", "RJ", "Rio de Janeiro", "LASA", "LASA - WEST SHOPPING"],
+  ["4000", "RJ", "Rio de Janeiro", "MAGAZINE LUIZA", "MAGAZINE LUIZA - BANGÚ"],
+  ["3999", "RJ", "Rio de Janeiro", "MAGAZINE LUIZA", "MAGAZINE LUIZA - BARRA SHOPPING"],
+  ["4106", "RJ", "Rio de Janeiro", "MAGAZINE LUIZA", "MAGAZINE LUIZA - PARK JACAREPAGUÁ - RJ"],
+  ["4043", "RJ", "Rio de Janeiro", "MAGAZINE LUIZA", "MAGAZINE LUIZA - SHOPPING NOVA AMERICA"],
+  ["4877", "RJ", "Rio de Janeiro", "MAGAZINE LUIZA", "MAGAZINE LUIZA - TAQUARA - RJ"],
+  ["4158", "RJ", "Rio de Janeiro", "MAGAZINE LUIZA", "MAGAZINE LUIZA – NORTE SHOPPING"],
+  ["4195", "RJ", "Rio de Janeiro", "SAMS CLUB", "SAM'S - BARRA DA TIJUCA"],
+  ["3760", "RJ", "Rio de Janeiro", "SAMS CLUB", "SAM'S - RIO DE JANEIRO"],
+  ["4242", "RJ", "Rio de Janeiro", "TELE RIO", "TELE RIO - CENTRO"],
+  ["4240", "RJ", "Rio de Janeiro", "TELE RIO", "TELE RIO - NORTE SHOPPING RJ"],
+  ["4430", "RJ", "Rio de Janeiro", "TELE RIO", "TELE RIO - NOVA AMERICA RJ"],
+  ["4843", "RJ", "Rio de Janeiro", "TELE RIO", "TELE RIO CENTRO 2 - RJ"],
+  ["36", "SP", "Barueri", "CARREFOUR", "CARREFOUR - SHOPPING TAMBORE"],
+  ["446", "SP", "Barueri", "CARREFOUR", "CARREFOUR - TAMBORE 2"],
+  ["2736", "SP", "Barueri", "MAGAZINE LUIZA", "MAGAZINE LUIZA - SHOPPING BARUERI"],
+  ["3758", "SP", "Barueri", "SAMS CLUB", "SAM'S - TAMBORÉ"],
+  ["2003", "SP", "Campinas", "CARREFOUR", "CARREFOUR - ELDORADO CAMPINAS"],
+  ["2595", "SP", "Campinas", "MAGAZINE LUIZA", "MAGAZINE LUIZA - FRANCISCO GLICERIO"],
+  ["452", "SP", "Cotia", "SAMS CLUB", "SAM'S - GRANJA VIANA"],
+  ["1576", "SP", "Guarulhos", "CARREFOUR", "CARREFOUR - GUARULHOS"],
+  ["1577", "SP", "Guarulhos", "CARREFOUR", "CARREFOUR - GUARULHOS DUTRA"],
+  ["1779", "SP", "Jundiaí", "CARREFOUR", "CARREFOUR - JUNDIAI"],
+  ["2284", "SP", "Jundiaí", "MAGAZINE LUIZA", "MAGAZINE LUIZA - JUNDIAI 277"],
+  ["1058", "SP", "Osasco", "CARREFOUR", "CARREFOUR - OSASCO"],
+  ["2676", "SP", "Osasco", "MAGAZINE LUIZA", "MAGAZINE LUIZA - SHOP UNIAO OSASCO"],
+  ["3748", "SP", "Osasco", "SAMS CLUB", "SAM'S - OSASCO"],
+  ["1282", "SP", "Santo André", "CARREFOUR", "CARREFOUR - CARREFOUR HUMAITA-STO ANDRE"],
+  ["1569", "SP", "Santo André", "CARREFOUR", "CARREFOUR - SANTO ANDRE ORATORIO"],
+  ["32", "SP", "Santo André", "CARREFOUR", "CARREFOUR - SANTO ANDRE SHC"],
+  ["3778", "SP", "Santo André", "SAMS CLUB", "SAM'S - SANTO ANDRE"],
+  ["1573", "SP", "São Bernardo do Campo", "CARREFOUR", "CARREFOUR - SENADOR VERGUEIRO"],
+  ["4441", "SP", "São Bernardo do Campo", "MAGAZINE LUIZA", "MAGAZINE LUIZA - CENTRO SAO BERNARDO DO CAMPO"],
+  ["1570", "SP", "São Caetano do Sul", "CARREFOUR", "CARREFOUR - SAO CAETANO"],
+  ["2091", "SP", "São Caetano do Sul", "CASAS BAHIA", "CASAS BAHIA - SAO CAETANO DO SUL"],
+  ["2292", "SP", "São Caetano do Sul", "MAGAZINE LUIZA", "MAGAZINE LUIZA - SAO CAETANO DO SUL 516"],
+  ["1287", "SP", "São José dos Campos", "CARREFOUR", "CARREFOUR - SAO JOSE DOS CAMPOS"],
+  ["2095", "SP", "São José dos Campos", "CASAS BAHIA", "CASAS BAHIA - SAO JOSE DOS CAMPOS 2"],
+  ["2294", "SP", "São José dos Campos", "MAGAZINE LUIZA", "MAGAZINE LUIZA - SAO JOSE DOS CAMPOS 104"],
+  ["1588", "SP", "São Paulo", "CARREFOUR", "CARREFOUR - ANCHIETA"],
+  ["1584", "SP", "São Paulo", "CARREFOUR", "CARREFOUR - ARICANDUVA"],
+  ["1612", "SP", "São Paulo", "CARREFOUR", "CARREFOUR - GIOVANNI GRONCHI"],
+  ["1626", "SP", "São Paulo", "CARREFOUR", "CARREFOUR - IMIGRANTES"],
+  ["4806", "SP", "São Paulo", "CARREFOUR", "CARREFOUR - JUCU PESSEGO - SAO PAULO - SP"],
+  ["942", "SP", "São Paulo", "CARREFOUR", "CARREFOUR - MARGINAL PINHEIROS"],
+  ["2011", "SP", "São Paulo", "CARREFOUR", "CARREFOUR - REBOUCAS (SHOPPING ELDORADO)"],
+  ["4150", "SP", "São Paulo", "CARREFOUR", "CARREFOUR - RODOVIA RAPOSO TAVARES"],
+  ["2001", "SP", "São Paulo", "CARREFOUR", "CARREFOUR - SHOPPING BUTANTA"],
+  ["48", "SP", "São Paulo", "CARREFOUR", "CARREFOUR - SHOPPING INTERLAGOS"],
+  ["26", "SP", "São Paulo", "CARREFOUR", "CARREFOUR - TATUAPE - ANALIA FRANCO"],
+  ["1598", "SP", "São Paulo", "CARREFOUR", "CARREFOUR - TIETE"],
+  ["4249", "SP", "São Paulo", "CASAS BAHIA", "CASAS BAHIA - FREGUESIA DO Ó"],
+  ["2120", "SP", "São Paulo", "CASAS BAHIA", "CASAS BAHIA - VILA NOVA CACHOEIRINHA"],
+  ["4653", "SP", "São Paulo", "CASAS BAHIA", "CASAS BAHIA - XP BERRINE - SP"],
+  ["4445", "SP", "São Paulo", "CASAS BAHIA", "CASAS BAHIA EXPERIENCE - ARICANDUVA"],
+  ["2385", "SP", "São Paulo", "CASAS BAHIA", "CASAS BAHIA EXPERIENCE - MARGINAL TIETE"],
+  ["4808", "SP", "São Paulo", "MAGAZINE LUIZA", "GALERIA - MAGAZINE LUIZA - PAULISTA"],
+  ["4233", "SP", "São Paulo", "MAGAZINE LUIZA", "MAGAZINE LUIZA - CACHOEIRINHA"],
+  ["4038", "SP", "São Paulo", "MAGAZINE LUIZA", "MAGAZINE LUIZA - CENTER NORTE"],
+  ["4248", "SP", "São Paulo", "MAGAZINE LUIZA", "MAGAZINE LUIZA - FREGUESIA DO Ó"],
+  ["2608", "SP", "São Paulo", "MAGAZINE LUIZA", "MAGAZINE LUIZA - INTERLAGOS"],
+  ["1314", "SP", "São Paulo", "MAGAZINE LUIZA", "MAGAZINE LUIZA - MARGINAL TIETE"],
+  ["3039", "SP", "São Paulo", "MAGAZINE LUIZA", "MAGAZINE LUIZA - SANTO AMARO"],
+  ["298", "SP", "São Paulo", "MAGAZINE LUIZA", "MAGAZINE LUIZA - SHOP ARICANDUVA"],
+  ["3176", "SP", "São Paulo", "MAGAZINE LUIZA", "MAGAZINE LUIZA - SP MARKET"],
+  ["2531", "SP", "São Paulo", "MAGAZINE LUIZA", "MAGAZINE LUIZA -TUCURUVI - 546"],
+  ["4137", "SP", "São Paulo", "SAMS CLUB", "SAMS - RADIAL"],
+  ["1601", "SP", "Taboão da Serra", "CARREFOUR", "CARREFOUR - SHOPPING TABOAO DA SERRA"]
+].map(function(r){return{id:r[0],uf:r[1],cidade:r[2],rede:r[3],loja:r[4]}});
+/*STORES_END*/
+
+/* Perguntas: ordem das opções e cor */
+var QS = [
+  {k:"PRECIFICADA", t:"Precificada", o:[["Sim","good"],["Não","bad"]]},
+  {k:"EXPOSICAO_BLACK", t:"Exposição de Black Friday", o:[["Ótima","good"],["Boa","neu"],["Regular","bad"]]},
+  {k:"CONCORRENCIA_X_EPSON", t:"Epson frente à concorrência", o:[["Melhor","good"],["Igual","mid"],["Inferior","bad"]]}
+];
+
+/* ===================== CHAVE DE ACESSO ===================== */
+var KEYNAME = "epson_dash_chave";
+(function(){
+  var m = location.hash.match(/chave=([^&]+)/);
+  try{
+    if(m){ CONFIG.token = decodeURIComponent(m[1]); localStorage.setItem(KEYNAME, CONFIG.token); }
+    else CONFIG.token = localStorage.getItem(KEYNAME) || "";
+  }catch(e){ if(m) CONFIG.token = m[1]; }
+})();
+function pedirChave(erro){
+  CONFIG.token = ""; try{ localStorage.removeItem(KEYNAME); }catch(e){}
+  $("upd").textContent = "Acesso restrito";
+  if(erro) $("alert").innerHTML = '<div class="err">'+erro+'</div>';
+  if(document.getElementById("pw")) return;
+  document.querySelector(".filters").style.display = "none";
+  $("out").innerHTML = '<form class="card" id="gate" style="max-width:380px;margin:30px auto"><h2>Digite a chave de acesso</h2>'
+    + '<input type="password" id="pw" autocomplete="current-password" style="width:100%;padding:12px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font:inherit;margin-bottom:10px">'
+    + '<button class="btn" type="submit" style="width:100%">Entrar</button></form>';
+  $("gate").onsubmit = function(e){
+    e.preventDefault(); CONFIG.token = $("pw").value.trim(); if(!CONFIG.token) return;
+    try{ localStorage.setItem(KEYNAME, CONFIG.token); }catch(x){}
+    $("alert").innerHTML = ""; $("out").innerHTML = '<div class="card msg">Carregando…</div>'; load();
+  };
+}
+
+/* ===================== DADOS ===================== */
+var ROWS = [], F = {uf:"",rede:"",rota:"",vis:"",dia:""};
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function pc(n,t){return t?Math.round(n/t*100):0}
+function dia(r){return String(r.DATA_HORA||"").slice(0,5)}
+/* A planilha pode devolver a data em ISO (UTC); converte para dd/MM/yyyy HH:mm:ss em Brasília */
+function fixDate(r){var d=String(r.DATA_HORA||"");if(/^\d{4}-\d\d-\d\dT/.test(d)){var p={};new Intl.DateTimeFormat("pt-BR",{timeZone:"America/Sao_Paulo",day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).formatToParts(new Date(d)).forEach(function(x){p[x.type]=x.value});r.DATA_HORA=p.day+"/"+p.month+"/"+p.year+" "+p.hour+":"+p.minute+":"+p.second}return r}
+function isDemo(){return /[?&]demo/.test(location.search)}
+
+function demoRows(){
+  var vis=["Ana","Bruno","Carla","Diego"],extra=[["KABUM","KABUM - SHOPPING CENTER NORTE","SP","SÃO PAULO"],["FAST SHOP","FAST SHOP - IGUATEMI","SP","SÃO PAULO"],["BEMOL","BEMOL - AVENIDA","AM","MANAUS"]];
+  var P=["Sim","Sim","Sim","Não"],E=["Ótima","Boa","Boa","Regular"],C=["Melhor","Igual","Igual","Inferior"],out=[],i,n=0;
+  function pick(a){return a[Math.floor(Math.random()*a.length)]}
+  for(i=0;i<34;i++){var s=STORES[i%STORES.length];out.push({ID:"d"+n++,DATA_HORA:(i%2?"27":"28")+"/11/2026 "+(9+i%9)+":"+(10+i%5*10)+":00",VISITANTE:vis[i%4],NO_ROTEIRO:"Sim",UF:s.uf,CIDADE:s.cidade,REDE:s.rede,LOJA:s.loja,PRECIFICADA:pick(P),EXPOSICAO_BLACK:pick(E),CONCORRENCIA_X_EPSON:pick(C),OBSERVACAO:i%7==0?"Ponta de gôndola sem preço da Black.":"",ID_LOJA:s.id})}
+  extra.forEach(function(x,j){out.push({ID:"d"+n++,DATA_HORA:"28/11/2026 14:2"+j+":00",VISITANTE:vis[j],NO_ROTEIRO:"Não",UF:x[2],CIDADE:x[3],REDE:x[0],LOJA:x[1],PRECIFICADA:pick(P),EXPOSICAO_BLACK:pick(E),CONCORRENCIA_X_EPSON:pick(C),OBSERVACAO:"",ID_LOJA:""})});
+  return out}
+
+function load(){
+  if(!isDemo() && !CONFIG.token){ pedirChave(); return; }
+  $("rf").disabled=true;
+  var p;
+  if(isDemo()){ p=Promise.resolve(demoRows()); $("alert").innerHTML='<div class="demo">Modo demonstração: dados fictícios.</div>'; }
+  else if(!CONFIG.endpoint){ $("alert").innerHTML='<div class="err">Configure CONFIG.endpoint no dashboard.html (veja apps-script/COMO-LIGAR.md). Para ver um exemplo, abra com ?demo no final do endereço.</div>'; $("rf").disabled=false; $("upd").textContent="Sem conexão configurada"; ROWS=[]; build(); return; }
+  else p=fetch(CONFIG.endpoint+(CONFIG.endpoint.indexOf("?")<0?"?":"&")+"token="+encodeURIComponent(CONFIG.token)).then(function(r){return r.json()}).then(function(j){if(!j.rows)throw new Error("Resposta sem dados. Confira o token.");return j.rows});
+  p.then(function(rows){document.querySelector(".filters").style.display="";ROWS=rows.filter(function(r){return r.LOJA}).map(fixDate);$("alert").innerHTML=isDemo()?$("alert").innerHTML:"";$("upd").textContent="Atualizado às "+new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})+" · "+ROWS.length+" visitas";build()})
+   .catch(function(e){if(/sem dados/.test(e.message||"")){pedirChave("Chave incorreta.");return}$("alert").innerHTML='<div class="err">Não foi possível carregar os dados: '+esc(e.message||e)+'</div>'})
+   .then(function(){$("rf").disabled=false});
+}
+
+/* ===================== FILTROS ===================== */
+function opts(id,label,vals,cur){var s=$(id);s.innerHTML='<option value="">'+label+'</option>'+vals.map(function(v){return'<option'+(v===cur?" selected":"")+'>'+esc(v)+'</option>'}).join("")}
+function uniq(k){var m={};ROWS.forEach(function(r){if(r[k])m[r[k]]=1});return Object.keys(m).sort()}
+function setupFilters(){
+  opts("fUf","Todas as UFs",uniq("UF"),F.uf);opts("fRede","Todas as redes",uniq("REDE"),F.rede);
+  opts("fVis","Todos os visitantes",uniq("VISITANTE"),F.vis);
+  var d={};ROWS.forEach(function(r){d[dia(r)]=1});opts("fDia","Todos os dias",Object.keys(d).sort(),F.dia);
+  $("fRota").innerHTML='<option value="">Roteiro + fora</option><option value="Sim"'+(F.rota=="Sim"?" selected":"")+'>Só roteiro Black</option><option value="Não"'+(F.rota=="Não"?" selected":"")+'>Só fora do roteiro</option>';
+}
+function view(){return ROWS.filter(function(r){return(!F.uf||r.UF==F.uf)&&(!F.rede||r.REDE==F.rede)&&(!F.rota||r.NO_ROTEIRO==F.rota)&&(!F.vis||r.VISITANTE==F.vis)&&(!F.dia||dia(r)==F.dia)})}
+[["fUf","uf"],["fRede","rede"],["fRota","rota"],["fVis","vis"],["fDia","dia"]].forEach(function(x){$(x[0]).onchange=function(){F[x[1]]=this.value;draw()}});
+
+/* ===================== DESENHO ===================== */
+function build(){setupFilters();draw()}
+function cnt(V,k,v){return V.filter(function(r){return r[k]==v}).length}
+function cell(n,t,good){ if(!t)return"<td>–</td>"; var p=pc(n,t); var c=good?(p>=80?"g":p<50?"b":"m"):(p<=20?"g":p>=50?"b":"m"); return'<td class="'+c+'">'+p+"%</td>"}
+
+function draw(){
+  var V=view();
+  if(!ROWS.length){$("out").innerHTML='<div class="card msg">Ainda não há respostas.</div>';return}
+  var n=V.length, rota=V.filter(function(r){return r.NO_ROTEIRO=="Sim"}), fora=n-rota.length;
+  var ids={};rota.forEach(function(r){ids[r.ID_LOJA||r.LOJA]=1});
+  var nm={};STORES.forEach(function(s){nm[s.id]=1;nm[s.loja]=1});
+  var cov=Object.keys(ids).filter(function(k){return nm[k]}).length, tot=STORES.filter(function(s){return(!F.uf||s.uf==F.uf)&&(!F.rede||s.rede==F.rede)}).length;
+  var pr=cnt(V,"PRECIFICADA","Sim"),prT=V.filter(function(r){return r.PRECIFICADA}).length;
+  var ex=cnt(V,"EXPOSICAO_BLACK","Ótima")+cnt(V,"EXPOSICAO_BLACK","Boa"),exT=V.filter(function(r){return r.EXPOSICAO_BLACK}).length;
+  var cm=cnt(V,"CONCORRENCIA_X_EPSON","Melhor")+cnt(V,"CONCORRENCIA_X_EPSON","Igual"),cmT=V.filter(function(r){return r.CONCORRENCIA_X_EPSON}).length;
+
+  var h='<div class="grid kpis">'
+   +'<div class="kpi"><small>Visitas registradas</small><b>'+n+'</b><span>'+rota.length+' no roteiro · '+fora+' fora</span></div>'
+   +'<div class="kpi"><small>Cobertura do roteiro</small><b>'+cov+' / '+tot+'</b><div class="cover"><i style="width:'+pc(cov,tot)+'%"></i></div><span>'+pc(cov,tot)+'% das lojas visitadas</span></div>'
+   +'<div class="kpi '+(pc(pr,prT)>=80?"good":pc(pr,prT)<50?"bad":"")+'"><small>Precificada</small><b>'+pc(pr,prT)+'%</b><span>'+pr+' de '+prT+' visitas</span></div>'
+   +'<div class="kpi '+(pc(ex,exT)>=80?"good":pc(ex,exT)<50?"bad":"")+'"><small>Exposição Ótima/Boa</small><b>'+pc(ex,exT)+'%</b><span>'+ex+' de '+exT+' visitas</span></div>'
+   +'<div class="kpi '+(pc(cm,cmT)>=80?"good":pc(cm,cmT)<50?"bad":"")+'"><small>Epson melhor ou igual à concorrência</small><b>'+pc(cm,cmT)+'%</b><span>'+cm+' de '+cmT+' visitas</span></div></div>';
+
+  h+='<div class="grid two"><div class="card"><h2>Respostas por pergunta</h2>';
+  QS.forEach(function(q){var t=V.filter(function(r){return r[q.k]}).length;
+    h+='<div class="q"><div class="nm">'+q.t+'<span>'+t+' respostas</span></div><div class="stack">'
+     +q.o.map(function(o){var c=cnt(V,q.k,o[0]);return c?'<i class="t-'+o[1]+'" style="width:'+pc(c,t)+'%" title="'+o[0]+': '+c+'">'+(pc(c,t)>=12?pc(c,t)+"%":"")+'</i>':""}).join("")
+     +'</div><div class="leg">'+q.o.map(function(o){return'<span><em class="t-'+o[1]+'"></em>'+o[0]+' '+cnt(V,q.k,o[0])+'</span>'}).join("")+'</div></div>'});
+  h+='</div>';
+
+  var at=[];V.forEach(function(r){var m=[];if(r.PRECIFICADA=="Não")m.push(["Sem preço","bad"]);if(r.EXPOSICAO_BLACK=="Regular")m.push(["Exposição regular","bad"]);if(r.CONCORRENCIA_X_EPSON=="Inferior")m.push(["Epson inferior","bad"]);if(m.length)at.push([r,m])});
+  at.sort(function(a,b){return b[1].length-a[1].length});
+  h+='<div class="card"><h2>Lojas que precisam de ação ('+at.length+')</h2><div class="list">'+(at.length?at.map(function(x){var r=x[0];return'<div class="it"><b>'+esc(r.LOJA)+'</b><small>'+esc(r.CIDADE)+'/'+esc(r.UF)+' · '+esc(r.VISITANTE)+' · '+esc(r.DATA_HORA)+'</small><div class="chips">'+x[1].map(function(c){return'<span class="chip '+c[1]+'">'+c[0]+'</span>'}).join("")+'</div>'+(r.OBSERVACAO?'<div class="ob">“'+esc(r.OBSERVACAO)+'”</div>':"")+'</div>'}).join(""):'<div class="msg">Nenhum alerta.</div>')+'</div></div></div>';
+
+  function tabela(k,title){var g={};V.forEach(function(r){var o=g[r[k]||"(sem info)"]=g[r[k]||"(sem info)"]||[];o.push(r)});
+    var t='<div class="card"><h2>'+title+'</h2><div class="sc"><table><tr><th></th><th>Visitas</th><th>Precificada</th><th>Expo. Ótima/Boa</th><th>Epson ≥ conc.</th></tr>';
+    Object.keys(g).sort().forEach(function(x){var a=g[x];t+="<tr><td>"+esc(x)+"</td><td>"+a.length+"</td>"
+      +cell(a.filter(function(r){return r.PRECIFICADA=="Sim"}).length,a.filter(function(r){return r.PRECIFICADA}).length,1)
+      +cell(a.filter(function(r){return r.EXPOSICAO_BLACK=="Ótima"||r.EXPOSICAO_BLACK=="Boa"}).length,a.filter(function(r){return r.EXPOSICAO_BLACK}).length,1)
+      +cell(a.filter(function(r){return r.CONCORRENCIA_X_EPSON=="Melhor"||r.CONCORRENCIA_X_EPSON=="Igual"}).length,a.filter(function(r){return r.CONCORRENCIA_X_EPSON}).length,1)+"</tr>"});
+    return t+"</table></div></div>"}
+  h+='<div class="grid two">'+tabela("UF","Resultado por UF")+tabela("REDE","Resultado por rede")+'</div>';
+
+  var fo=V.filter(function(r){return r.NO_ROTEIRO!="Sim"});
+  var vc={};V.forEach(function(r){vc[r.VISITANTE||"(sem nome)"]=(vc[r.VISITANTE||"(sem nome)"]||0)+1});
+  h+='<div class="grid two"><div class="card"><h2>Lojas fora do roteiro ('+fo.length+')</h2><div class="list">'+(fo.length?fo.map(function(r){return'<div class="it"><b>'+esc(r.LOJA)+'</b><small>'+(r.REDE?esc(r.REDE)+" · ":"")+esc(r.CIDADE)+'/'+esc(r.UF)+' · '+esc(r.VISITANTE)+'</small><div class="chips">'+chips(r)+'</div></div>'}).join(""):'<div class="msg">Nenhuma.</div>')+'</div></div>'
+   +'<div class="card"><h2>Visitas por visitante</h2><div class="list">'+Object.keys(vc).sort(function(a,b){return vc[b]-vc[a]}).map(function(v){return'<div class="it"><b>'+esc(v)+'</b><small>'+vc[v]+' visita(s)</small></div>'}).join("")+'</div></div></div>';
+
+  h+='<div class="card"><h2>Últimas visitas</h2><div class="list">'+V.slice().reverse().slice(0,30).map(function(r){return'<div class="it"><b>'+esc(r.LOJA)+(r.NO_ROTEIRO=="Sim"?"":' <span class="chip mid">fora do roteiro</span>')+'</b><small>'+esc(r.CIDADE)+'/'+esc(r.UF)+' · '+esc(r.VISITANTE)+' · '+esc(r.DATA_HORA)+'</small><div class="chips">'+chips(r)+'</div>'+(r.OBSERVACAO?'<div class="ob">“'+esc(r.OBSERVACAO)+'”</div>':"")+'</div>'}).join("")+'</div></div>';
+  $("out").innerHTML=h;
+}
+function chips(r){return QS.map(function(q){var v=r[q.k];if(!v)return"";var t="neu";q.o.forEach(function(o){if(o[0]==v)t=o[1]});return'<span class="chip '+t+'">'+esc(q.t.split(" ")[0])+': '+esc(v)+'</span>'}).join("")}
+
+$("rf").onclick=load;
+$("dl").onclick=function(){var V=view();if(!V.length)return;var cols=["DATA_HORA","VISITANTE","NO_ROTEIRO","UF","CIDADE","REDE","LOJA","PRECIFICADA","EXPOSICAO_BLACK","CONCORRENCIA_X_EPSON","OBSERVACAO"];
+  var t=[cols.join(";")].concat(V.map(function(r){return cols.map(function(c){return'"'+String(r[c]==null?"":r[c]).replace(/"/g,'""')+'"'}).join(";")})).join("\r\n");
+  var a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["﻿"+t],{type:"text/csv;charset=utf-8"}));a.download="dashboard_black_2026.csv";document.body.appendChild(a);a.click();setTimeout(function(){a.remove()},500)};
+load();
+if(CONFIG.refreshSeconds&&!isDemo())setInterval(load,CONFIG.refreshSeconds*1000);
+</script>
+</body>
+</html>
